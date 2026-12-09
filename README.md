@@ -9,5 +9,3 @@ I'm an accelerated **M.S. in Cybercrime and Investigations** (Expected May 2028)
 - 🌐 **Languages:** English & Spanish (Fluent)
 - 📂 **Featured Work:** [Cybersecurity Investigations Portfolio](https://github.com/melaniapena/cybersecurity-portfolio)
 - 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/melania-pe%C3%B1a-756611254/) | penamelania639@gmail.com
-
--->
