@@ -1,6 +1,6 @@
 ## Hi, I'm Melania Peña 👋
 
-I'm an accelerated **M.S. in Cybercrime and Investigations** (Expected May 2028) and **B.S. in Cybercrime & Homeland Security** (Expected May 2027, Computer Science minor) student at **The University of Scranton**. I focus on bridging technical security operations—packet triage, log analysis, and Python automation—with structured cyber investigations and executive reporting.
+I'm an accelerated **M.S. in Cybercrime and Investigations** (Expected May 2028) and **B.S. in Cybercrime & Homeland Security** (Expected May 2027, Computer Science minor) student at **The University of Scranton**. I focus on bridging technical security operations, including packet triage, log analysis, and Python automation with structured cyber investigations and executive reporting.
 
 - 🔭 **Focus Areas:** Cyber Threat Intelligence (CTI), Digital Forensics & Incident Response (DFIR), and Tier-1 SOC Operations
 - 🛠️ **Core Stack:** Splunk, Wireshark, Kali Linux, PowerShell, Python, Java, MITRE ATT&CK, Malpedia, CentralOps, Carrot2
